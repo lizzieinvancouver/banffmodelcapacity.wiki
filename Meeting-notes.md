@@ -1,4 +1,4 @@
-### 24 Nov 2025
+### 24 November 2025 (Charles, Lizzie, Victor)
 
 * reference model (GP) model 
 * candidate model (scientific) model
